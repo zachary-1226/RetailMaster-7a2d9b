@@ -1,0 +1,140 @@
+<!--
+
+=========================================================
+* ShopCore Free - Bootstrap 5 Dashboard
+=========================================================
+
+
+
+=========================================================
+
+
+-->
+{% load i18n static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <!-- Primary Meta Tags -->
+
+    <title>
+        Django ShopCore Dashboard - Sign IN | AppSeed
+    </title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="title" content="ShopCore Free Bootstrap Dashboard - Sign up page">
+    <meta name="author" content="Zachary">
+    <meta name="description"
+          content="ShopCore Pro is a Premium Bootstrap 5 Admin Dashboard featuring over 800 components, 10+ plugins and 20 example pages using Vanilla JS.">
+    <meta name="keywords"
+          content="bootstrap 5, bootstrap, bootstrap 5 admin dashboard, bootstrap 5 dashboard, bootstrap 5 charts, bootstrap 5 calendar, bootstrap 5 datepicker, bootstrap 5 tables, bootstrap 5 datatable, vanilla js datatable, Zachary, Zachary dashboard, Zachary admin dashboard">
+    <link rel="canonical" href="https://appseed.us/admin-dashboards/django-dashboard-ShopCore">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="ShopCore Free Bootstrap Dashboard - Sign up page">
+    <meta property="og:description"
+          content="ShopCore Pro is a Premium Bootstrap 5 Admin Dashboard featuring over 800 components, 10+ plugins and 20 example pages using Vanilla JS.">
+    <meta property="og:image"
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="ShopCore Free Bootstrap Dashboard - Sign up page">
+    <meta property="twitter:description"
+          content="ShopCore Pro is a Premium Bootstrap 5 Admin Dashboard featuring over 800 components, 10+ plugins and 20 example pages using Vanilla JS.">
+    <meta property="twitter:image"
+
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="120x120"
+          href="{% static 'admin_shop_core/assets/img/favicon/apple-touch-icon.png' %}">
+    <link rel="icon" type="image/png" sizes="32x32"
+          href="{% static 'admin_shop_core/assets/img/favicon/favicon-32x32.png' %}">
+    <link rel="icon" type="image/png" sizes="16x16"
+          href="{% static 'admin_shop_core/assets/img/favicon/favicon-16x16.png' %}">
+    <link rel="manifest" href="{% static 'admin_shop_core/assets/img/favicon/site.webmanifest' %}">
+    <link rel="mask-icon" href="{% static 'admin_shop_core/assets/img/favicon/safari-pinned-tab.svg' %}" color="#ffffff">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="theme-color" content="#ffffff">
+
+    <!-- FA Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+          integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ=="
+          crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- Sweet Alert -->
+    <link type="text/css" href="{% static 'admin_shop_core/assets/vendor/sweetalert2/dist/sweetalert2.min.css' %}"
+          rel="stylesheet">
+
+    <!-- Notyf -->
+    <link type="text/css" href="{% static 'admin_shop_core/assets/vendor/notyf/notyf.min.css' %}" rel="stylesheet">
+
+    <!-- ShopCore CSS -->
+    <link type="text/css" href="{% static 'admin_shop_core/assets/css/ShopCore.css' %}" rel="stylesheet">
+
+    <!-- Specific Page JS goes HERE  -->
+    {% block extrastyle %}{% endblock %}
+    {% block extrahead %}{% endblock %}
+    {% block blockbots %}
+        <meta name="robots" content="NONE,NOARCHIVE">
+    {% endblock %}
+</head>
+
+<body>
+
+{% block content %}{% endblock content %}
+
+<!-- Core -->
+<script src="{% static "admin_shop_core/assets/vendor/jquery/jquery.min.js" %}"></script>
+<script src="{% static 'admin_shop_core/assets/vendor/@popperjs/core/dist/umd/popper.min.js' %}"></script>
+<script src="{% static 'admin_shop_core/assets/vendor/bootstrap/dist/js/bootstrap.min.js' %}"></script>
+
+<!-- Vendor JS -->
+<script src="{% static 'admin_shop_core/assets/vendor/onscreen/dist/on-screen.umd.min.js' %}"></script>
+
+<!-- Slider -->
+<script src="{% static 'admin_shop_core/assets/vendor/nouislider/distribute/nouislider.min.js' %}"></script>
+
+<!-- Smooth scroll -->
+<script src="{% static 'admin_shop_core/assets/vendor/smooth-scroll/dist/smooth-scroll.polyfills.min.js' %}"></script>
+
+<!-- Charts -->
+<script src="{% static 'admin_shop_core/assets/vendor/chartist/dist/chartist.min.js' %}"></script>
+<script src="{% static 'admin_shop_core/assets/vendor/chartist-plugin-tooltips/dist/chartist-plugin-tooltip.min.js' %}"></script>
+
+<!-- Datepicker -->
+<script src="{% static 'admin_shop_core/assets/vendor/vanillajs-datepicker/dist/js/datepicker.min.js' %}"></script>
+
+<!-- Sweet Alerts 2 -->
+<script src="{% static 'admin_shop_core/assets/vendor/sweetalert2/dist/sweetalert2.all.min.js' %}"></script>
+
+<!-- Moment JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.27.0/moment.min.js"></script>
+
+<!-- Vanilla JS Datepicker -->
+<script src="{% static 'admin_shop_core/assets/vendor/vanillajs-datepicker/dist/js/datepicker.min.js' %}"></script>
+
+<!-- Notyf -->
+<script src="{% static 'admin_shop_core/assets/vendor/notyf/notyf.min.js' %}"></script>
+
+<!-- Simplebar -->
+<script src="{% static 'admin_shop_core/assets/vendor/simplebar/dist/simplebar.min.js' %}"></script>
+
+<!-- Github buttons -->
+<script async="" defer="" src="https://buttons.github.io/buttons.js"></script>
+
+<!-- ShopCore JS -->
+<script src="{% static 'admin_shop_core/assets/js/ShopCore.js' %}"></script>
+<script src="{% static 'admin_shop_core/assets/js/scripts.js' %}"></script>
+
+<script>
+    {% if messages %}
+        {% for message in messages %}
+            notification['{{ message.tags }}']("<p class='{{ direction.panel }}'>" + '{{ message|capfirst }}' + "</p>", 'top', '{{ direction.notify }}');
+        {% endfor %}
+    {% endif %}
+</script>
+
+<!-- Specific Page JS goes HERE  -->
+{% block extrascript %}{% endblock %}
+</body>
+</html>
